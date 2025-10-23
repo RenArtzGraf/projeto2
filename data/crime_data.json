@@ -1,0 +1,120 @@
+{
+  "last_update": "2025-10-23T21:09:22.353039",
+  "source": "SSPDS/Supesp - Ceará (Dados de Exemplo)",
+  "municipalities": [
+    {
+      "name": "Fortaleza",
+      "lat": -3.7327,
+      "lon": -38.527,
+      "crime_rate": 85,
+      "crimes": {
+        "CVLI": 524,
+        "Homicídio": 245,
+        "Latrocínio": 12
+      }
+    },
+    {
+      "name": "Caucaia",
+      "lat": -3.7361,
+      "lon": -38.6531,
+      "crime_rate": 72,
+      "crimes": {
+        "CVLI": 157,
+        "Homicídio": 98,
+        "Latrocínio": 8
+      }
+    },
+    {
+      "name": "Juazeiro do Norte",
+      "lat": -7.2139,
+      "lon": -39.3153,
+      "crime_rate": 65,
+      "crimes": {
+        "CVLI": 38,
+        "Homicídio": 32,
+        "Latrocínio": 2
+      }
+    },
+    {
+      "name": "Maracanaú",
+      "lat": -3.8767,
+      "lon": -38.6256,
+      "crime_rate": 78,
+      "crimes": {
+        "CVLI": 112,
+        "Homicídio": 89,
+        "Latrocínio": 6
+      }
+    },
+    {
+      "name": "Sobral",
+      "lat": -3.6861,
+      "lon": -40.3497,
+      "crime_rate": 58,
+      "crimes": {
+        "CVLI": 75,
+        "Homicídio": 65,
+        "Latrocínio": 3
+      }
+    },
+    {
+      "name": "Crato",
+      "lat": -7.2344,
+      "lon": -39.4094,
+      "crime_rate": 52,
+      "crimes": {
+        "CVLI": 23,
+        "Homicídio": 20,
+        "Latrocínio": 1
+      }
+    },
+    {
+      "name": "Itapipoca",
+      "lat": -3.4939,
+      "lon": -39.5786,
+      "crime_rate": 48,
+      "crimes": {
+        "CVLI": 37,
+        "Homicídio": 32,
+        "Latrocínio": 2
+      }
+    },
+    {
+      "name": "Maranguape",
+      "lat": -3.8906,
+      "lon": -38.6858,
+      "crime_rate": 61,
+      "crimes": {
+        "CVLI": 54,
+        "Homicídio": 48,
+        "Latrocínio": 2
+      }
+    },
+    {
+      "name": "Iguatu",
+      "lat": -6.3597,
+      "lon": -39.2989,
+      "crime_rate": 55,
+      "crimes": {
+        "CVLI": 23,
+        "Homicídio": 20,
+        "Latrocínio": 1
+      }
+    },
+    {
+      "name": "Quixadá",
+      "lat": -4.9717,
+      "lon": -39.0147,
+      "crime_rate": 45,
+      "crimes": {
+        "CVLI": 23,
+        "Homicídio": 20,
+        "Latrocínio": 1
+      }
+    }
+  ],
+  "metadata": {
+    "total_municipalities": 10,
+    "state": "Ceará"
+  }
+}
